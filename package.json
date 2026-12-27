@@ -1,0 +1,14 @@
+{
+  "name": "mesa",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Mesa — F&B Business-in-a-Box: web guest menu, owner control room (Next.js), one Supabase backend",
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "dev:dashboard": "npm run dev --workspace dashboard",
+    "build:dashboard": "npm run build --workspace dashboard"
+  }
+}

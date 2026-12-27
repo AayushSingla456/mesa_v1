@@ -1,0 +1,35 @@
+# Dependencies
+node_modules/
+
+# Builds
+.next/
+.expo/
+dist/
+build/
+out/
+bin/
+obj/
+*.tsbuildinfo
+
+# WPF/.NET
+*.user
+.vs/
+*.DotSettings.user
+
+# Env & secrets
+.env
+.env.local
+.env.*.local
+*.p12
+apps/pos/MesaPos/config.json
+
+# Supabase local dev
+supabase/.temp/
+supabase/.branches/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# EAS
+.eas/
